@@ -1797,6 +1797,24 @@
     "Trigo": 71.85,
     "Vaca": 11.3
    }
+  },
+  {
+   "boletim": 2469,
+   "de": "2026-11-30",
+   "ate": "2026-12-04",
+   "pdf": "https://www.emater.tche.br/site/arquivos_pdf/precos/preco_03122026.pdf",
+   "medias": {
+    "Arroz": 79.28,
+    "Boi": 12.8,
+    "Búfalo": 9.92,
+    "Cordeiro": 15.17,
+    "Feijão": 227.6,
+    "Milho": 62.0,
+    "Soja": 147.37,
+    "Suíno": 4.93,
+    "Trigo": 72.44,
+    "Vaca": 11.3
+   }
   }
  ]
 }

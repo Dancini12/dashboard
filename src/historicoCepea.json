@@ -1,45 +1,45 @@
 {
   "fonte": "CEPEA/ESALQ",
-  "ultimoDia": "2026-11-30",
+  "ultimoDia": "2026-12-07",
   "series": {
     "boi": {
       "nome": "Indicador do Boi Gordo CEPEA/ESALQ (São Paulo)",
       "unidade": "R$/@",
       "ultimo": {
-        "data": "2026-11-30",
-        "valor": 398.1
+        "data": "2026-12-07",
+        "valor": 397.5
       }
     },
     "soja": {
       "nome": "Indicador da Soja CEPEA/ESALQ, Paraná",
       "unidade": "R$/saca de 60 kg",
       "ultimo": {
-        "data": "2026-11-30",
-        "valor": 158.83
+        "data": "2026-12-07",
+        "valor": 159.06
       }
     },
     "milho": {
       "nome": "Indicador do Milho ESALQ/B3 (Campinas)",
       "unidade": "R$/saca de 60 kg",
       "ultimo": {
-        "data": "2026-11-30",
-        "valor": 67.97
+        "data": "2026-12-07",
+        "valor": 67.09
       }
     },
     "cafe": {
       "nome": "Indicador do Café Arábica CEPEA/ESALQ",
       "unidade": "R$/saca de 60 kg",
       "ultimo": {
-        "data": "2026-11-30",
-        "valor": 1655.43
+        "data": "2026-12-07",
+        "valor": 1653.88
       }
     },
     "trigo": {
       "nome": "Preço médio do trigo CEPEA/ESALQ, Paraná",
       "unidade": "R$/tonelada",
       "ultimo": {
-        "data": "2026-11-30",
-        "valor": 1581.91
+        "data": "2026-12-07",
+        "valor": 1580.86
       }
     }
   },
@@ -94,11 +94,11 @@
     },
     {
       "ano": "2026",
-      "boi": 352.36,
-      "soja": 134.13,
-      "milho": 67.13,
-      "cafe": 1747.28,
-      "trigo": 1371.38
+      "boi": 353.33,
+      "soja": 134.67,
+      "milho": 67.14,
+      "cafe": 1744.79,
+      "trigo": 1375.69
     }
   ]
 }

@@ -6,12 +6,12 @@
   "Búfalo": "kg vivo",
   "Cordeiro": "kg vivo",
   "Feijão": "60 kg",
-  "Leite": "Litro",
   "Milho": "60 kg",
   "Soja": "60 kg",
   "Suíno": "kg vivo",
   "Trigo": "60 kg",
-  "Vaca": "kg vivo"
+  "Vaca": "kg vivo",
+  "Leite": "Litro"
  },
  "semanas": [
   {
@@ -1869,6 +1869,24 @@
     "Suíno": 5.01,
     "Trigo": 72.43,
     "Vaca": 11.58
+   }
+  },
+  {
+   "boletim": 2473,
+   "de": "2026-12-28",
+   "ate": "2027-01-01",
+   "pdf": "https://www.emater.tche.br/site/arquivos_pdf/precos/preco_31122026.pdf",
+   "medias": {
+    "Arroz": 79.76,
+    "Boi": 13.15,
+    "Búfalo": 9.93,
+    "Cordeiro": 15.39,
+    "Feijão": 247.4,
+    "Milho": 61.48,
+    "Soja": 146.67,
+    "Suíno": 4.84,
+    "Trigo": 72.77,
+    "Vaca": 11.62
    }
   }
  ]

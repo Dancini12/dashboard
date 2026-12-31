@@ -1,18 +1,18 @@
 {
   "fonte": "Emater/RS-Ascar, Cotações Agropecuárias",
-  "boletim": 2472,
+  "boletim": 2473,
   "semana": {
-    "de": "21/12/2026",
-    "ate": "25/12/2026"
+    "de": "28/12/2026",
+    "ate": "01/01/2027"
   },
   "comparacao": {
-    "semanaAnterior": "17/12/2026",
-    "mesAnterior": "26/11/2026",
-    "anoAnterior": "25/12/2025"
+    "semanaAnterior": "24/12/2026",
+    "mesAnterior": "03/12/2026",
+    "anoAnterior": "01/01/2026"
   },
-  "pdf": "https://www.emater.tche.br/site/arquivos_pdf/precos/preco_24122026.pdf",
+  "pdf": "https://www.emater.tche.br/site/arquivos_pdf/precos/preco_31122026.pdf",
   "pagina": "https://www.emater.tche.br/site/info-agro/precos_semanais.php",
-  "geradoEm": "2026-12-24T02:16:04+00:00",
+  "geradoEm": "2026-12-31T02:12:09+00:00",
   "produtos": [
     {
       "nome": "Arroz",
@@ -20,14 +20,10 @@
       "minimo": 70.0,
       "medio": 79.76,
       "maximo": 90.0,
-      "semanaAnterior": 79.41,
-      "mesAnterior": 78.94,
-      "anoAnterior": 52.53,
+      "semanaAnterior": 79.76,
+      "mesAnterior": 79.28,
+      "anoAnterior": 53.99,
       "municipios": [
-        {
-          "nome": "Alegrete",
-          "valor": 79.61
-        },
         {
           "nome": "Arroio Grande",
           "valor": 83.5
@@ -38,7 +34,7 @@
         },
         {
           "nome": "Camaquã",
-          "valor": 84.33
+          "valor": 84.0
         },
         {
           "nome": "Candelária",
@@ -57,12 +53,8 @@
           "valor": 75.0
         },
         {
-          "nome": "Santa Vitória do Palmar",
-          "valor": 79.74
-        },
-        {
-          "nome": "São Gabriel",
-          "valor": 79.0
+          "nome": "São Borja",
+          "valor": 77.4
         },
         {
           "nome": "São Lourenço do Sul",
@@ -71,10 +63,6 @@
         {
           "nome": "São Sepé",
           "valor": 76.0
-        },
-        {
-          "nome": "Uruguaiana",
-          "valor": 78.0
         }
       ]
     },
@@ -82,16 +70,12 @@
       "nome": "Boi",
       "unidade": "kg vivo",
       "minimo": 12.25,
-      "medio": 13.05,
+      "medio": 13.15,
       "maximo": 14.0,
-      "semanaAnterior": 12.86,
-      "mesAnterior": 12.77,
-      "anoAnterior": 10.8,
+      "semanaAnterior": 13.05,
+      "mesAnterior": 12.8,
+      "anoAnterior": 10.65,
       "municipios": [
-        {
-          "nome": "Alegrete",
-          "valor": 13.55
-        },
         {
           "nome": "Arroio Grande",
           "valor": 12.6
@@ -105,16 +89,12 @@
           "valor": 12.5
         },
         {
-          "nome": "Frederico Westphalen",
-          "valor": 12.85
-        },
-        {
           "nome": "Ipê",
-          "valor": 13.4
+          "valor": 13.6
         },
         {
           "nome": "Jaguarão",
-          "valor": 13.2
+          "valor": 14.0
         },
         {
           "nome": "Lagoa Vermelha",
@@ -126,14 +106,10 @@
         },
         {
           "nome": "Pinheiro Machado",
-          "valor": 12.83
+          "valor": 12.9
         },
         {
           "nome": "Rio Pardo",
-          "valor": 12.5
-        },
-        {
-          "nome": "Santa Vitória do Palmar",
           "valor": 12.5
         },
         {
@@ -141,34 +117,18 @@
           "valor": 13.1
         },
         {
-          "nome": "Santo Cristo",
+          "nome": "São Borja",
           "valor": 13.5
-        },
-        {
-          "nome": "São Gabriel",
-          "valor": 13.1
-        },
-        {
-          "nome": "Uruguaiana",
-          "valor": 13.2
         }
       ]
     },
     {
       "nome": "Búfalo",
       "unidade": "kg vivo",
-      "minimo": 9.56,
-      "medio": 10.54,
-      "maximo": 11.9,
+      "minimo": 8.0,
+      "medio": 9.93,
+      "maximo": 11.8,
       "municipios": [
-        {
-          "nome": "Alegrete",
-          "valor": 9.56
-        },
-        {
-          "nome": "Passo do Sobrado",
-          "valor": 10.2
-        },
         {
           "nome": "Rio Pardo",
           "valor": 10.0
@@ -178,52 +138,36 @@
           "valor": 11.8
         },
         {
-          "nome": "São Gabriel",
-          "valor": 11.9
-        },
-        {
-          "nome": "São Miguel das Missões",
-          "valor": 9.8
+          "nome": "São Borja",
+          "valor": 8.0
         }
       ]
     },
     {
       "nome": "Cordeiro",
       "unidade": "kg vivo",
-      "minimo": 15.0,
-      "medio": 15.56,
-      "maximo": 17.0,
-      "semanaAnterior": 15.57,
-      "mesAnterior": 15.13,
-      "anoAnterior": 12.86,
+      "minimo": 12.5,
+      "medio": 15.39,
+      "maximo": 18.0,
+      "semanaAnterior": 15.56,
+      "mesAnterior": 15.17,
+      "anoAnterior": 12.71,
       "municipios": [
         {
-          "nome": "Alegrete",
-          "valor": 15.92
-        },
-        {
-          "nome": "Caçapava do Sul",
-          "valor": 15.0
-        },
-        {
           "nome": "Jaguarão",
-          "valor": 17.0
+          "valor": 18.0
         },
         {
           "nome": "Pinheiro Machado",
-          "valor": 15.0
+          "valor": 15.05
         },
         {
           "nome": "Santo Antônio das Missões",
           "valor": 16.0
         },
         {
-          "nome": "São Gabriel",
-          "valor": 15.0
-        },
-        {
-          "nome": "Uruguaiana",
-          "valor": 15.0
+          "nome": "São Borja",
+          "valor": 12.5
         }
       ]
     },
@@ -231,39 +175,27 @@
       "nome": "Feijão",
       "unidade": "60 kg",
       "minimo": 200.0,
-      "medio": 245.0,
+      "medio": 247.4,
       "maximo": 295.0,
-      "semanaAnterior": 230.71,
-      "mesAnterior": 227.67,
-      "anoAnterior": 119.78,
+      "semanaAnterior": 245.0,
+      "mesAnterior": 227.6,
+      "anoAnterior": 116.35,
       "municipios": [
         {
           "nome": "Cruz Alta",
-          "valor": 225.0
+          "valor": 255.0
         },
         {
-          "nome": "Entre Rios do Sul",
-          "valor": 240.0
-        },
-        {
-          "nome": "Frederico Westphalen",
-          "valor": 230.0
-        },
-        {
-          "nome": "Ibiraiaras",
-          "valor": 295.0
+          "nome": "Erechim",
+          "valor": 235.0
         },
         {
           "nome": "Ipê",
-          "valor": 230.0
+          "valor": 252.0
         },
         {
           "nome": "Lagoa Vermelha",
           "valor": 295.0
-        },
-        {
-          "nome": "Nova Palma",
-          "valor": 245.0
         },
         {
           "nome": "São José do Ouro",
@@ -272,80 +204,15 @@
       ]
     },
     {
-      "nome": "Leite",
-      "unidade": "Litro",
-      "minimo": 2.03,
-      "medio": 2.34,
-      "maximo": 2.59,
-      "municipios": [
-        {
-          "nome": "Alegrete",
-          "valor": 2.46
-        },
-        {
-          "nome": "Carlos Barbosa",
-          "valor": 2.45
-        },
-        {
-          "nome": "Chapada",
-          "valor": 2.59
-        },
-        {
-          "nome": "Frederico Westphalen",
-          "valor": 2.2
-        },
-        {
-          "nome": "Ibiraiaras",
-          "valor": 2.35
-        },
-        {
-          "nome": "Ijuí",
-          "valor": 2.45
-        },
-        {
-          "nome": "Marau",
-          "valor": 2.03
-        },
-        {
-          "nome": "Pelotas",
-          "valor": 2.2
-        },
-        {
-          "nome": "Santa Rosa",
-          "valor": 2.31
-        },
-        {
-          "nome": "Santo Cristo",
-          "valor": 2.3
-        },
-        {
-          "nome": "Sertão",
-          "valor": 2.5
-        },
-        {
-          "nome": "São Lourenço do Sul",
-          "valor": 2.31
-        },
-        {
-          "nome": "Venâncio Aires",
-          "valor": 2.3
-        }
-      ]
-    },
-    {
       "nome": "Milho",
       "unidade": "60 kg",
       "minimo": 59.0,
-      "medio": 61.32,
+      "medio": 61.48,
       "maximo": 70.0,
-      "semanaAnterior": 62.48,
-      "mesAnterior": 62.28,
-      "anoAnterior": 63.14,
+      "semanaAnterior": 61.32,
+      "mesAnterior": 62.0,
+      "anoAnterior": 62.18,
       "municipios": [
-        {
-          "nome": "Alegrete",
-          "valor": 61.0
-        },
         {
           "nome": "Cachoeira do Sul",
           "valor": 61.0
@@ -359,6 +226,10 @@
           "valor": 59.0
         },
         {
+          "nome": "Capão Bonito do Sul",
+          "valor": 59.0
+        },
+        {
           "nome": "Carazinho",
           "valor": 60.0
         },
@@ -367,16 +238,16 @@
           "valor": 60.0
         },
         {
-          "nome": "Frederico Westphalen",
-          "valor": 60.0
+          "nome": "Cruzeiro do Sul",
+          "valor": 64.5
+        },
+        {
+          "nome": "Erechim",
+          "valor": 59.0
         },
         {
           "nome": "Giruá",
           "valor": 59.0
-        },
-        {
-          "nome": "Ijuí",
-          "valor": 59.04
         },
         {
           "nome": "Ipê",
@@ -388,7 +259,7 @@
         },
         {
           "nome": "Lagoa Vermelha",
-          "valor": 64.0
+          "valor": 60.0
         },
         {
           "nome": "Marau",
@@ -396,11 +267,11 @@
         },
         {
           "nome": "Nova Bassano",
-          "valor": 70.0
+          "valor": 64.0
         },
         {
           "nome": "Passo Fundo",
-          "valor": 62.0
+          "valor": 65.0
         },
         {
           "nome": "Pelotas",
@@ -408,22 +279,14 @@
         },
         {
           "nome": "Quatro Irmãos",
-          "valor": 59.0
+          "valor": 60.0
         },
         {
           "nome": "Roca Sales",
           "valor": 66.0
         },
         {
-          "nome": "Santa Bárbara do Sul",
-          "valor": 59.04
-        },
-        {
           "nome": "Santa Rosa",
-          "valor": 59.0
-        },
-        {
-          "nome": "Seberi",
           "valor": 59.0
         },
         {
@@ -431,16 +294,12 @@
           "valor": 61.0
         },
         {
+          "nome": "São Borja",
+          "valor": 59.0
+        },
+        {
           "nome": "São Lourenço do Sul",
           "valor": 64.0
-        },
-        {
-          "nome": "São Miguel das Missões",
-          "valor": 59.0
-        },
-        {
-          "nome": "Venâncio Aires",
-          "valor": 59.0
         }
       ]
     },
@@ -448,75 +307,71 @@
       "nome": "Soja",
       "unidade": "60 kg",
       "minimo": 144.0,
-      "medio": 147.15,
-      "maximo": 152.0,
-      "semanaAnterior": 148.41,
-      "mesAnterior": 148.0,
-      "anoAnterior": 127.31,
+      "medio": 146.67,
+      "maximo": 153.0,
+      "semanaAnterior": 147.15,
+      "mesAnterior": 147.37,
+      "anoAnterior": 127.09,
       "municipios": [
-        {
-          "nome": "Alegrete",
-          "valor": 146.0
-        },
         {
           "nome": "Arroio Grande",
           "valor": 149.0
         },
         {
           "nome": "Cachoeira do Sul",
-          "valor": 147.0
+          "valor": 146.0
         },
         {
           "nome": "Camaquã",
-          "valor": 150.5
+          "valor": 150.0
         },
         {
           "nome": "Carazinho",
-          "valor": 145.0
+          "valor": 144.0
         },
         {
           "nome": "Chapada",
-          "valor": 145.0
+          "valor": 144.0
         },
         {
           "nome": "Cruz Alta",
           "valor": 145.0
         },
         {
-          "nome": "Espumoso",
+          "nome": "Cruzeiro do Sul",
+          "valor": 144.0
+        },
+        {
+          "nome": "Erechim",
           "valor": 145.0
         },
         {
-          "nome": "Frederico Westphalen",
-          "valor": 149.0
-        },
-        {
-          "nome": "Ijuí",
-          "valor": 145.02
+          "nome": "Espumoso",
+          "valor": 144.0
         },
         {
           "nome": "Jaguarão",
-          "valor": 149.0
+          "valor": 148.0
         },
         {
           "nome": "Lagoa Vermelha",
-          "valor": 152.0
+          "valor": 153.0
         },
         {
           "nome": "Marau",
-          "valor": 145.0
+          "valor": 144.0
         },
         {
           "nome": "Passo Fundo",
-          "valor": 147.0
+          "valor": 148.0
         },
         {
           "nome": "Pelotas",
-          "valor": 150.0
+          "valor": 149.0
         },
         {
           "nome": "Quatro Irmãos",
-          "valor": 147.0
+          "valor": 144.0
         },
         {
           "nome": "Rio Pardo",
@@ -524,31 +379,23 @@
         },
         {
           "nome": "Roca Sales",
-          "valor": 145.0
-        },
-        {
-          "nome": "Santa Bárbara do Sul",
-          "valor": 145.02
+          "valor": 144.0
         },
         {
           "nome": "Santa Rosa",
-          "valor": 145.0
+          "valor": 144.0
         },
         {
           "nome": "Sertão",
-          "valor": 150.0
+          "valor": 152.0
         },
         {
-          "nome": "São Gabriel",
-          "valor": 147.0
+          "nome": "São Borja",
+          "valor": 144.0
         },
         {
           "nome": "São Lourenço do Sul",
           "valor": 152.0
-        },
-        {
-          "nome": "São Miguel das Missões",
-          "valor": 144.0
         }
       ]
     },
@@ -556,19 +403,19 @@
       "nome": "Suíno",
       "unidade": "kg vivo",
       "minimo": 4.75,
-      "medio": 5.01,
+      "medio": 4.84,
       "maximo": 5.1,
-      "semanaAnterior": 4.93,
+      "semanaAnterior": 5.01,
       "mesAnterior": 4.93,
-      "anoAnterior": 6.42,
+      "anoAnterior": 6.43,
       "municipios": [
         {
-          "nome": "Frederico Westphalen",
-          "valor": 5.1
+          "nome": "Charrua",
+          "valor": 4.75
         },
         {
-          "nome": "Ijuí",
-          "valor": 5.1
+          "nome": "Erechim",
+          "valor": 4.75
         },
         {
           "nome": "Marau",
@@ -584,15 +431,19 @@
       "nome": "Trigo",
       "unidade": "60 kg",
       "minimo": 70.0,
-      "medio": 72.43,
+      "medio": 72.77,
       "maximo": 78.0,
-      "semanaAnterior": 72.67,
-      "mesAnterior": 71.85,
-      "anoAnterior": 54.07,
+      "semanaAnterior": 72.43,
+      "mesAnterior": 72.44,
+      "anoAnterior": 54.35,
       "municipios": [
         {
           "nome": "Cachoeira do Sul",
           "valor": 71.0
+        },
+        {
+          "nome": "Campinas do Sul",
+          "valor": 72.0
         },
         {
           "nome": "Carazinho",
@@ -603,16 +454,12 @@
           "valor": 73.0
         },
         {
+          "nome": "Erechim",
+          "valor": 74.0
+        },
+        {
           "nome": "Espumoso",
           "valor": 73.0
-        },
-        {
-          "nome": "Frederico Westphalen",
-          "valor": 72.0
-        },
-        {
-          "nome": "Ijuí",
-          "valor": 72.0
         },
         {
           "nome": "Jaguarão",
@@ -632,36 +479,28 @@
         },
         {
           "nome": "Santo Antônio das Missões",
-          "valor": 71.0
+          "valor": 71.04
         },
         {
           "nome": "Sertão",
           "valor": 78.0
         },
         {
-          "nome": "São Gabriel",
-          "valor": 72.0
-        },
-        {
-          "nome": "São Miguel das Missões",
-          "valor": 71.0
+          "nome": "São Borja",
+          "valor": 73.0
         }
       ]
     },
     {
       "nome": "Vaca",
       "unidade": "kg vivo",
-      "minimo": 10.75,
-      "medio": 11.58,
+      "minimo": 10.5,
+      "medio": 11.62,
       "maximo": 12.5,
-      "semanaAnterior": 11.43,
+      "semanaAnterior": 11.58,
       "mesAnterior": 11.3,
-      "anoAnterior": 9.43,
+      "anoAnterior": 9.32,
       "municipios": [
-        {
-          "nome": "Alegrete",
-          "valor": 11.55
-        },
         {
           "nome": "Arroio Grande",
           "valor": 12.0
@@ -672,19 +511,15 @@
         },
         {
           "nome": "Camaquã",
-          "valor": 10.9
-        },
-        {
-          "nome": "Frederico Westphalen",
-          "valor": 11.4
+          "valor": 10.5
         },
         {
           "nome": "Ipê",
-          "valor": 11.3
+          "valor": 11.7
         },
         {
           "nome": "Jaguarão",
-          "valor": 11.75
+          "valor": 12.5
         },
         {
           "nome": "Lagoa Vermelha",
@@ -696,30 +531,18 @@
         },
         {
           "nome": "Pinheiro Machado",
-          "valor": 11.68
+          "valor": 11.7
         },
         {
           "nome": "Rio Pardo",
           "valor": 11.0
         },
         {
-          "nome": "Santa Vitória do Palmar",
-          "valor": 10.8
-        },
-        {
           "nome": "Santo Antônio das Missões",
           "valor": 11.8
         },
         {
-          "nome": "Santo Cristo",
-          "valor": 12.5
-        },
-        {
-          "nome": "São Gabriel",
-          "valor": 11.9
-        },
-        {
-          "nome": "Uruguaiana",
+          "nome": "São Borja",
           "valor": 12.0
         }
       ]
